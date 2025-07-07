@@ -1,0 +1,12 @@
+.env
+todo.py
+test/*
+venv/*
+__pycache__
+controllers/__pycache__
+documents/*
+downloads/*
+routes/__pycache__
+services/__pycache__
+temp
+google_ocr.json 
